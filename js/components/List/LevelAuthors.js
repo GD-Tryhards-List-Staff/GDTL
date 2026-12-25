@@ -9,7 +9,7 @@ export default {
             required: true,
         },
         verifier: {
-            type: [String, Array]
+            type: [String, Array],
             required: true,
         },
     },
@@ -28,7 +28,7 @@ export default {
                 </p>
                 <div class="type-title-sm">Verifier</div>
                 <p class="type-body">
-                    <span>{{ verifier }}</span>
+                    <span>{{ Array.isArray(verifier) ? verifier.join(', ') : verifier }}</span>
                 </p>
             </template>
             <template v-else>
@@ -41,7 +41,7 @@ export default {
                 </p>
                 <div class="type-title-sm">Verifier</div>
                 <p class="type-body">
-                    <span>{{ verifier }}</span>
+                    <span>{{ Array.isArray(verifier) ? verifier.join(', ') : verifier }}</span>
                 </p>
             </template>
             <div class="type-title-sm">Publisher</div>
