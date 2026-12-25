@@ -58,9 +58,11 @@ export async function fetchLeaderboard() {
         }
 
         // Verification
+        const verifiers = Array.isArray(level.verifier) ? level.verifier : [level.verifier];
+    verifiers.forEach((v) => {
         const verifier = Object.keys(scoreMap).find(
-            (u) => u.toLowerCase() === level.verifier.toLowerCase(),
-        ) || level.verifier;
+            (u) => u.toLowerCase() === v.toLowerCase(),
+        ) || v;
         scoreMap[verifier] ??= {
             verified: [],
             completed: [],
@@ -73,6 +75,7 @@ export async function fetchLeaderboard() {
             score: score(rank + 1, 100, level.percentToQualify),
             link: level.verification,
         });
+    });
 
         // Records
         level.records.forEach((record) => {
