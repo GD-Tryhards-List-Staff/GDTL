@@ -8,5 +8,30 @@
     "percentToQualify": "100",
     "NLW Tier": "Beginner",
     "records": [
+        {
+            "user": "Talci",
+            "link": "https://youtu.be/XZ66G47AkFA?si=XlAZTFgQqQV9q7H3",
+            "percent": 100
+        },
+        {
+            "user": "Fulcrin",
+            "link": "https://youtu.be/nCbFhQvSy44?si=SWIoq52GdJnnL5yP",
+            "percent": 100
+        },
+        {
+            "user": "slkgng",
+            "link": "https://youtu.be/ldZZUUV2_ew?si=HIUsZzkNb0hZjz4u",
+            "percent": 100
+        },
+        {
+            "user": "Pengwiun",
+            "link": "https://youtu.be/2VLLTs4H4Z4?si=XIiMhFgcg5o327xo",
+            "percent": 100
+        },
+        {
+            "user": "schmuglbub",
+            "link": "https://youtu.be/IG2PWTUTXEU?si=r5SCtDv5EbAyA-ra",
+            "percent": 100
+        }
     ]
 }
